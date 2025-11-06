@@ -1,0 +1,36 @@
+body{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+.hed{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    border: 5px solid grey;
+    background-color: black;
+    color: white;
+    width: 100vw;
+}
+.number{
+    text-align: center;
+    align-items: center;
+}
+.cen{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.b{
+    margin-top: 10px;
+}
+.submit,.start{
+    background-color: aqua;
+}
+
